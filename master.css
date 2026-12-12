@@ -1,0 +1,44 @@
+#page-container{
+    background:linear-gradient(#ffd9ef 0%, #f5f7cd 50%, #d6fcff 100%);
+}
+
+button{
+    background-color:#fcacd1;
+    transition: background 0.35s;
+    border:solid;
+    border-radius:0.25px;
+    border-width:1px;
+    border-bottom-width:2px;
+}
+
+button#homeButton{
+    border:solid;
+    border-width:1px;
+    border-left-width:2px;
+    border-bottom-width:2px;
+}
+
+button:hover{
+    background-color:#86dccc;
+    
+}
+
+#navbar{
+    display:flex;
+    background-color:white;
+}
+
+#katelogo{
+    background-color:white;
+    transition: background 0.5s;
+}
+
+#katelogo:hover{
+    background-color:lightgray;
+}
+
+#navbar-empty-space{
+    border:solid;
+    border-color:white;
+    border-width:50px;
+}
